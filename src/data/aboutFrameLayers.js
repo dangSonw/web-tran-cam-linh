@@ -17,7 +17,7 @@ export const ABOUT_CONTENT = Object.freeze({
     'It is I, Linh Tran, the forest’s whisperer. I am here to navigate you through this magical place which I have spent over a decade building from a single sprout of life.',
     'I very much hope you will find it worthwhile wandering here.',
   ],
-  resumeUrl: 'https://drive.google.com/file/d/1JWuDqlU5EpR0llFK-OCUFfjW0kKleWaU/view?usp=sharing',
+  resumeUrl: 'https://drive.google.com/file/d/1N74YYbDuHNPIWPX-jbP6EVK9EbbT8D4Q/view?usp=sharing',
 })
 
 export const ABOUT_SKY_CIRCLES = Object.freeze([
